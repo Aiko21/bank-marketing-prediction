@@ -1,0 +1,12 @@
+services:
+
+  bank-marketing-app:
+
+    build: .
+
+    container_name: bank-marketing-app
+
+    ports:
+      - "8501:8501"
+
+    restart: unless-stopped
